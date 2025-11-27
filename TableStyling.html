@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table Example</title>
+
+    <style>
+        table {
+            width: 500px;
+            border-collapse: collapse;
+            margin: 30px auto;
+        }
+        th, td {
+            border: 1px solid black;
+            padding: 10px;
+            text-align: center;
+        }
+        thead th {
+            background-color: gray;
+            color: white;
+        }
+        tfoot td {
+            background-color: lightgray;
+            font-weight: bold;
+        }
+        .col1 { background-color: #f5e7c2; }
+        .col2 { background-color: #f7f7f7; }
+        .col3 { background-color: #e8f0ff; }
+        .col4 { background-color: #60b560; }
+    </style>
+</head>
+<body>
+
+<table>
+    <caption style="font-size:22px; color:chocolate;"><b>Student Marks Table</b></caption>
+
+    <colgroup>
+        <col class="col1">
+        <col class="col2">
+        <col class="col3">
+        <col class="col4">
+    </colgroup>
+
+    <thead>
+        <tr>
+            <th>Roll No</th>
+            <th>Name</th>
+            <th>English</th>
+            <th>Math</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        <tr>
+            <td>1</td>
+            <td>Ali</td>
+            <td>78</td>
+            <td>88</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>Sana</td>
+            <td>92</td>
+            <td>85</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>Ahmed</td>
+            <td>67</td>
+            <td>90</td>
+        </tr>
+    </tbody>
+
+    <tfoot>
+        <tr>
+            <td colspan="4">Total Students: 3</td>
+        </tr>
+    </tfoot>
+</table>
+
+</body>
+</html>

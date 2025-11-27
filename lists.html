@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Colored Lists with Hover</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f9f9f9;
+            color: #333;
+        }
+
+        h1 {
+            color: #2c3e50;
+            margin-bottom: 10px;
+        }
+
+        hr {
+            
+            height: 9px;
+            background-color: #ccc;
+            margin: 20px 0;
+        }
+
+        ul {
+            list-style-type: disc;
+            padding-left: 20px;
+            background-color: #e0f7fa;
+            border-radius: 5px;
+        }
+
+        ul li {
+            padding: 5px 0;
+           
+        }
+
+        ul li:hover {
+            background-color: #26c6da;
+            color: white;
+            
+        }
+
+        ol {
+            padding-left: 20px;
+            background-color: #fff3e0;
+            border-radius: 5px;
+        }
+
+        ol li {
+            padding: 5px 0;
+            
+        }
+
+        ol li:hover {
+            background-color: #ffb74d;
+            color: white;
+            
+        }
+
+        dl {
+            padding-left: 10px;
+            background-color: #e8f5e9;
+            border-radius: 5px;
+        }
+
+        dl dt {
+            font-weight: bold;
+            margin-top: 8px;
+        }
+
+        dl dd {
+            margin-left: 15px;
+            margin-bottom: 5px;
+        }
+
+        dl dd:hover {
+            color: #388e3c;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Fruits</h1>
+    <ul>
+        <li><a href="https://www.google.com/search?sca_esv=2b4071618c37111c&rlz=1C1CHBF_enPK1188PK1188&sxsrf=AE3TifPbLGkaDQd6EcL1JeMbNroDIWD3uA:1763287709382&udm=2&fbs=AIIjpHxU7SXXniUZfeShr2fp4giZ1Y6MJ25_tmWITc7uy4KIeoJTKjrFjVxydQWqI2NcOhYPURIv2wPgv_w_sE_0Sc6QqqU7k8cSQndc5mTXCIWHa5yWh8UZLeaMB2TzsL707pc1UdUOyvWrdH9KzB0rwa56e4sZMK6yB9HCSc5sZ95qH7WhtZ4UgYYwhFKAtUJ9yDKl7bQ8&q=bananas&sa=X&ved=2ahUKEwjdybfMtvaQAxU7dUEAHR4DC_YQtKgLegQIIhAB&biw=1280&bih=585&dpr=1.5">Banana</a></li>
+        <li><a href="https://www.google.com/search?q=Apple&sca_esv=2b4071618c37111c&rlz=1C1CHBF_enPK1188PK1188&udm=2&biw=1280&bih=585&sxsrf=AE3TifPK1sOJ_26HJTytExeSKwzLSBoN2Q%3A1763287712670&ei=oKIZaazQKKuShbIP9MjJ6QM&ved=0ahUKEwisoIDOtvaQAxUrSUEAHXRkMj0Q4dUDCBI&uact=5&oq=Apple&gs_lp=Egtnd3Mtd2l6LWltZyIFQXBwbGUyChAAGIAEGEMYigUyChAAGIAEGEMYigUyChAAGIAEGEMYigUyChAAGIAEGEMYigUyCBAAGIAEGLEDMggQABiABBixAzIIEAAYgAQYsQMyCBAAGIAEGLEDMggQABiABBixAzIFEAAYgARI6hZQlAhYxRBwAXgAkAEAmAGLAqABzAmqAQMyLTW4AQPIAQD4AQGYAgagAqkKqAIKwgIKECMYJxjJAhjqAsICBxAjGCcYyQLCAg0QABiABBixAxhDGIoFwgILEAAYgAQYsQMYigXCAg4QABiABBixAxiDARiKBZgDFJIHBTEuMC41oAeJGbIHAzItNbgHlArCBwUyLTEuNcgHSg&sclient=gws-wiz-img">Apple</a></li>
+        <li><a href="https://www.google.com/search?q=orange+fruit&sca_esv=2b4071618c37111c&rlz=1C1CHBF_enPK1188PK1188&udm=2&biw=1280&bih=585&sxsrf=AE3TifOs3rgSEnrrhoGVAStjeeK646IB7Q%3A1763287900332&ei=XKMZacv9E9aFhbIPjsKYyAc&ved=0ahUKEwjLm76nt_aQAxXWQkEAHQ4hBnkQ4dUDCBI&uact=5&oq=orange+fruit&gs_lp=Egtnd3Mtd2l6LWltZyIMb3JhbmdlIGZydWl0MhAQABiABBixAxhDGIMBGIoFMgYQABgHGB4yBhAAGAcYHjIGEAAYBxgeMgYQABgHGB4yBhAAGAcYHjIGEAAYBxgeMgYQABgHGB4yBhAAGAcYHjIKEAAYgAQYQxiKBUi1CVAAWABwAXgAkAEAmAEAoAEAqgEAuAEDyAEAmAIBoAIPmAMAiAYBkgcBMaAHALIHALgHAMIHAzMtMcgHDA&sclient=gws-wiz-img">Orange</a></li>
+        <li><a href="https://www.google.com/search?q=grapes&sca_esv=2b4071618c37111c&rlz=1C1CHBF_enPK1188PK1188&udm=2&biw=1280&bih=585&sxsrf=AE3TifOs3rgSEnrrhoGVAStjeeK646IB7Q%3A1763287900332&ei=XKMZacv9E9aFhbIPjsKYyAc&oq=Grapes&gs_lp=Egtnd3Mtd2l6LWltZyIGR3JhcGVzKgIIADINEAAYgAQYsQMYQxiKBTIKEAAYgAQYQxiKBTIKEAAYgAQYQxiKBTIKEAAYgAQYQxiKBTIKEAAYgAQYQxiKBTIKEAAYgAQYQxiKBTIKEAAYgAQYQxiKBTIKEAAYgAQYQxiKBTIFEAAYgAQyBRAAGIAESMebAVDOBljSkAFwAngAkAEEmAG_AqABuhWqAQUyLTkuMrgBAcgBAPgBAZgCCaACog-oAgrCAgcQIxgnGMkCwgIGEAAYBxgewgIKECMYJxjJAhjqAsICCBAAGIAEGLEDmAMHiAYBkgcHMi4wLjUuMqAH5kCyBwUyLTUuMrgHiw_CBwUyLTMuNsgHUw&sclient=gws-wiz-img">Grapes</a></li>
+        
+    </ul>
+
+    <hr>
+
+    <h1>Recipe of Cake</h1>
+    <ol>
+        <li>Preheat oven</li>
+        <li>Mix ingredients</li>
+        <li>Pour batter</li>
+        <li>Bake 30 mins</li>
+        <li>Let it cool</li>
+    </ol>
+
+    <hr>
+
+    <h1>Products</h1>
+    <dl>
+        <dt>Item1</dt>
+        <dd>Quantity: 1, Price: 2000</dd>
+
+        <dt>Item2</dt>
+        <dd>Quantity: 6, Price: 9000</dd>
+
+        <dt>Item3</dt>
+        <dd>Quantity: 3, Price: 4500</dd>
+    </dl>
+
+</body>
+</html>

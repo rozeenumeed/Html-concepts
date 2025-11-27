@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Styled Form Demo</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+            
+        }
+
+        h1{
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        form{
+            background: white;
+            padding: 20px;
+            margin-bottom: 25px;
+            border-radius: 10px;
+            box-shadow: 7px 3px 10px rgba(0,0,0,0.1);
+        }
+
+        fieldset{
+            border: 2px solid #4CAF50;
+            padding: 15px;
+            border-radius: 10px;
+        }
+
+        legend{
+            padding: 5px 10px;
+            background: #4CAF50;
+            color: white;
+            border-radius: 5px;
+        }
+
+        label{
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        input{
+            width: 20%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            margin:5px auto;
+        }
+
+        input[type="submit"],
+        input[type="reset"],
+        input[type="button"]{
+            padding: 10px 20px;
+            border: none;
+            background: #4CAF50;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        input[type="submit"]:hover,
+        input[type="reset"]:hover,
+        input[type="button"]:hover{
+            background: #45a049;
+        }
+
+        .range-box{
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        svg{
+            display: block;
+            margin: 20px auto;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Complete Form Collection</h1>
+
+<form>
+    <fieldset>
+        <legend>Personal Information</legend>
+
+        <label>Name:</label>
+        <input type="text">
+
+        <label>Age:</label>
+        <input type="number">
+
+        <label>Email:</label>
+        <input type="email">
+    </fieldset>
+</form>
+
+<form>
+  <label >Web browser you mostly use</label>
+  <input list="browsers" placeholder="choose">
+  <datalist id="browsers">
+    <option value="Edge">
+    <option value="Firefox">
+    <option value="Chrome">
+    <option value="Opera">
+    <option value="Safari">
+  </datalist>
+</form>
+
+<form oninput="x.value=parseInt(a.value)+parseInt(b.value)">
+  <div class="range-box">
+    <span>0</span>
+    <input type="range" id="a" name="a" value="50">
+    <span>100 +</span>
+    <input type="number" id="b" name="b" value="50">
+    <span>=</span>
+    <output name="x" for="a b"></output>
+  </div>
+  <input type="submit">
+</form>
+
+<form>
+  <fieldset>
+    <legend>Information</legend>
+    <label for="fname">First name:</label>
+    <input type="text" id="fname" name="fname" value="John">
+
+    <label for="lname">Last name:</label>
+    <input type="text" id="lname" name="lname" value="Doe"><br>
+
+    <input type="submit" value="Submit">
+    <input type="reset" value="Reset">
+  </fieldset>
+</form>
+
+<form>
+  <label for="favcolor">Select your favorite color:</label>
+  <input type="color" id="favcolor" name="favcolor">
+  <br>
+  <input type="Submit"></input>
+</form>
+
+<form>
+  <label for="birthday">Exam Date:</label>
+  <input type="date" id="birthday" name="birthday">
+<br>
+<br>
+<input type="button" onclick="alert('Hello World!')" value="Click Me!">
+
+<br>
+  <label for="birthdaytime">Birthday (date and time):</label>
+  <input type="datetime-local" id="birthdaytime" name="birthdaytime">
+<br>
+<br>
+
+<input type="image" src="images/image1.png" alt="Submit" width="25%" height="60">
+<br>
+
+
+  <label for="myfile">Select a file:</label>
+  <input type="file" id="myfile" name="myfile">
+<br>
+
+  <label for="fname2">Percentage in exam:</label>
+  <input type="text" id="fname2" name="fname2">
+<br>
+  <input type="hidden" id="custId" name="custId" value="3487">
+  <input type="submit" value="Submit">
+</form>
+
+<form>
+  <label for="bdaymonth">Birthday (month and year):</label>
+  <input type="month" id="bdaymonth" name="bdaymonth">
+ 
+</form>
+
+<form action="https://www.google.com/search" method="get">
+  <label for="gsearch">Search Google:</label>
+  <input type="search" id="gsearch" name="q">
+  <br><br>
+
+  <input type="submit" value="Go to Google">
+</form>
+
+
+<form>
+  <label for="appt">Select a time:</label>
+  <input type="time" id="appt" name="appt">
+
+  <br>
+<br>
+<h2 style="font-size:medium">How to fill a form </h2>
+<audio controls >
+        <source src="https://ieltsliz.com/wp-content/uploads/2014/12/Oxford_Orientation_Summer_Course.mp3" type="audio/mpeg">
+    </audio>
+    <br>
+    <br>
+
+  
+
+  
+  <iframe 
+    width="560" 
+    height="315" 
+    src="https://www.youtube.com/embed/taFQQFZsDRU">
+  </iframe>
+
+
+  
+</form>
+
+
+
+
+
+</body>
+</html>

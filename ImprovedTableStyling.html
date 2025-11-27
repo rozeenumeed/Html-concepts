@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tables with Hover Effects</title>
+
+    <style>
+        
+        .table1 {
+            width: 60%;
+            border-collapse: collapse;
+            margin-bottom: 40px;
+        }
+
+        .table1 th, .table1 td {
+            border: 2px solid black;
+            padding: 10px;
+            text-align: center;
+            
+        }
+
+        .table1 th:hover, .table1 td:hover {
+            background-color: lightblue;
+            transition: 0.3s; 
+            transform: scale(1.1); 
+        }
+
+        .table2 {
+            width: 60%;
+            border-collapse: collapse;
+        }
+
+        .table2 th, .table2 td {
+            border: 2px solid green;
+            padding: 10px;
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .table2 th:hover, .table2 td:hover {
+            background-color: lightgreen;
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+
+<body>
+
+<table class="table1">
+    <caption>Student Marks</caption>
+
+    <colgroup>
+        <col span="1" style="background-color: #f9e6e6;">
+        <col span="1" style="background-color: #e6f9e6;">
+        <col span="1" style="background-color: #e6e6f9;">
+    </colgroup>
+
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Subject</th>
+            <th>Marks</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        <tr>
+            <td>Ali</td>
+            <td>Math</td>
+            <td>90</td>
+        </tr>
+        <tr>
+            <td>Sara</td>
+            <td>English</td>
+            <td>85</td>
+        </tr>
+    </tbody>
+
+    <tfoot>
+        <tr>
+            <td colspan="3">End of Table 1</td>
+        </tr>
+    </tfoot>
+</table>
+
+
+
+<table class="table2">
+    <caption>Employee Data</caption>
+
+    <colgroup>
+        <col span="1">
+        <col span="1" style="background-color: #f0fff0;">
+        <col span="1">
+    </colgroup>
+
+    <thead>
+        <tr>
+            <th>Employee</th>
+            <th>Department</th>
+            <th>Salary</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        <tr>
+            <td>John</td>
+            <td>HR</td>
+            <td>50000</td>
+        </tr>
+        <tr>
+            <td>Maya</td>
+            <td>IT</td>
+            <td>65000</td>
+        </tr>
+    </tbody>
+
+    <tfoot>
+        <tr>
+            <td colspan="3">End of Table 2</td>
+        </tr>
+    </tfoot>
+</table>
+
+</body>
+</html>
